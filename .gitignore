@@ -1,0 +1,50 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# API Keys and secrets
+*_key.txt
+*_secret.txt
+config.ini
+secrets.json
+
+# Database
+*.sqlite
+*.db
+*.sqlite3
+
+# Checkpoints and state
+*.checkpoint
+task_memory.sqlite
+
